@@ -1,0 +1,1028 @@
+[
+  {
+    "id": 1,
+    "priority": 100,
+    "action": {
+      "type": "allow"
+    },
+    "condition": {
+      "requestDomains": [
+        "challenges.cloudflare.com",
+        "turnstile.cloudflare.com",
+        "recaptcha.net",
+        "www.recaptcha.net",
+        "hcaptcha.com",
+        "js.hcaptcha.com",
+        "awswaf.com",
+        "captcha.awswaf.com",
+        "stripe.com",
+        "js.stripe.com",
+        "checkout.stripe.com",
+        "razorpay.com",
+        "checkout.razorpay.com",
+        "cashfree.com",
+        "sdk.cashfree.com",
+        "paypal.com",
+        "payu.in",
+        "paytm.in",
+        "securegw.paytm.in",
+        "billdesk.com",
+        "ccavenue.com",
+        "accounts.google.com",
+        "login.microsoftonline.com",
+        "appleid.apple.com",
+        "auth0.com",
+        "okta.com"
+      ],
+      "resourceTypes": [
+        "main_frame",
+        "sub_frame",
+        "script",
+        "xmlhttprequest",
+        "image",
+        "stylesheet",
+        "other"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 90,
+    "action": {
+      "type": "allow"
+    },
+    "condition": {
+      "initiatorDomains": [
+        "challenges.cloudflare.com",
+        "turnstile.cloudflare.com",
+        "recaptcha.net",
+        "www.recaptcha.net",
+        "hcaptcha.com",
+        "js.hcaptcha.com",
+        "awswaf.com",
+        "captcha.awswaf.com",
+        "stripe.com",
+        "js.stripe.com",
+        "checkout.stripe.com",
+        "razorpay.com",
+        "checkout.razorpay.com",
+        "cashfree.com",
+        "sdk.cashfree.com",
+        "paypal.com",
+        "payu.in",
+        "paytm.in",
+        "securegw.paytm.in",
+        "billdesk.com",
+        "ccavenue.com",
+        "accounts.google.com",
+        "login.microsoftonline.com",
+        "appleid.apple.com",
+        "auth0.com",
+        "okta.com"
+      ],
+      "resourceTypes": [
+        "script",
+        "xmlhttprequest",
+        "sub_frame",
+        "other"
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "priority": 25,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "requestDomains": [
+        "doubleclick.net",
+        "googlesyndication.com",
+        "googleadservices.com",
+        "adservice.google.com",
+        "pagead2.googlesyndication.com",
+        "tpc.googlesyndication.com",
+        "amazon-adsystem.com",
+        "aax-us-east.amazon-adsystem.com",
+        "criteo.com",
+        "criteo.net",
+        "taboola.com",
+        "outbrain.com",
+        "pubmatic.com",
+        "rubiconproject.com",
+        "openx.net",
+        "adnxs.com",
+        "casalemedia.com",
+        "adsrvr.org",
+        "bidswitch.net",
+        "indexww.com",
+        "lijit.com",
+        "3lift.com",
+        "sharethrough.com",
+        "teads.tv",
+        "mgid.com",
+        "revcontent.com",
+        "adcolony.com",
+        "adroll.com",
+        "media.net",
+        "smartadserver.com",
+        "yieldmo.com",
+        "spotxchange.com",
+        "moatads.com",
+        "doubleverify.com",
+        "adsafeprotected.com",
+        "zedo.com",
+        "infolinks.com",
+        "revenuehits.com"
+      ],
+      "domainType": "thirdParty",
+      "resourceTypes": [
+        "script",
+        "xmlhttprequest",
+        "ping",
+        "image",
+        "sub_frame",
+        "media",
+        "other"
+      ]
+    }
+  },
+  {
+    "id": 11,
+    "priority": 28,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "requestDomains": [
+        "popads.net",
+        "popcash.net",
+        "popmyads.com",
+        "propellerads.com",
+        "propellerclick.com",
+        "monetag.com",
+        "alwingulla.com",
+        "dolohen.com",
+        "hilltopads.net",
+        "hilltopads.com",
+        "admaven.com",
+        "ad-maven.com",
+        "adcash.com",
+        "acscdn.com",
+        "richads.com",
+        "richpush.co",
+        "galaksion.com",
+        "rollerads.com",
+        "evadav.com",
+        "bidvertiser.com",
+        "clickadilla.com",
+        "mondiad.com",
+        "pushhouse.com",
+        "push.house",
+        "kadam.net",
+        "mybid.io"
+      ],
+      "resourceTypes": [
+        "main_frame",
+        "sub_frame",
+        "script",
+        "xmlhttprequest",
+        "ping",
+        "image",
+        "media",
+        "other"
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "priority": 28,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "requestDomains": [
+        "exoclick.com",
+        "juicyads.com",
+        "adsterra.com",
+        "highperformanceformat.com",
+        "topcreativeformat.com",
+        "effectivegatecpm.com",
+        "clickadu.com",
+        "trafficstars.com",
+        "trafficjunky.net",
+        "trafficjunky.com",
+        "trafficforce.com",
+        "trafficfactory.biz",
+        "eroadvertising.com",
+        "plugrush.com",
+        "adspyglass.com",
+        "pushground.com",
+        "onclicka.com",
+        "onclickalgo.com",
+        "onclickmax.com",
+        "twinred.com",
+        "realsrv.com",
+        "magsrv.com",
+        "tsyndicate.com",
+        "pemsrv.com",
+        "a-ads.com",
+        "zeroredirect1.com"
+      ],
+      "resourceTypes": [
+        "main_frame",
+        "sub_frame",
+        "script",
+        "xmlhttprequest",
+        "ping",
+        "image",
+        "media",
+        "other"
+      ]
+    }
+  },
+  {
+    "id": 13,
+    "priority": 25,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "requestDomains": [
+        "google-analytics.com",
+        "googletagmanager.com",
+        "analytics.google.com",
+        "stats.g.doubleclick.net",
+        "segment.io",
+        "cdn.segment.com",
+        "mixpanel.com",
+        "amplitude.com",
+        "heapanalytics.com",
+        "quantserve.com",
+        "scorecardresearch.com",
+        "mc.yandex.ru",
+        "bam.nr-data.net",
+        "js-agent.newrelic.com",
+        "nr-data.net",
+        "hotjar.com",
+        "hotjar.io",
+        "fullstory.com",
+        "clarity.ms",
+        "logrocket.com",
+        "lr-ingest.io",
+        "mouseflow.com",
+        "crazyegg.com",
+        "inspectlet.com",
+        "smartlook.com",
+        "browser-intake-datadoghq.com",
+        "datadoghq-browser-agent.com",
+        "sentry.io",
+        "ingest.sentry.io",
+        "bugsnag.com",
+        "rollbar.com",
+        "optimizely.com",
+        "vwo.com",
+        "abtasty.com",
+        "connect.facebook.net",
+        "analytics.tiktok.com",
+        "snap.licdn.com",
+        "px.ads.linkedin.com",
+        "sc-static.net",
+        "ct.pinterest.com",
+        "static.ads-twitter.com",
+        "analytics.twitter.com",
+        "bat.bing.com",
+        "tr.snapchat.com",
+        "pixel.quantserve.com",
+        "omtrdc.net",
+        "demdex.net",
+        "everesttech.net",
+        "krxd.net",
+        "bluekai.com",
+        "rlcdn.com",
+        "tapad.com",
+        "branch.io",
+        "app.link",
+        "appsflyer.com",
+        "adjust.com",
+        "onesignal.com",
+        "pushengage.com",
+        "webpushr.com"
+      ],
+      "domainType": "thirdParty",
+      "resourceTypes": [
+        "script",
+        "xmlhttprequest",
+        "ping",
+        "image",
+        "sub_frame",
+        "other"
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "priority": 24,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "requestDomains": [
+        "intercom.io",
+        "widget.intercom.io",
+        "drift.com",
+        "js.driftt.com",
+        "embed.tawk.to",
+        "client.crisp.chat",
+        "static.zdassets.com",
+        "ekr.zdassets.com",
+        "js.hs-scripts.com",
+        "js.hs-analytics.net",
+        "js.hsforms.net",
+        "js.usemessages.com",
+        "wchat.freshchat.com",
+        "cdn.livechatinc.com",
+        "code.tidio.co"
+      ],
+      "domainType": "thirdParty",
+      "resourceTypes": [
+        "script",
+        "xmlhttprequest",
+        "sub_frame",
+        "stylesheet",
+        "other"
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "priority": 30,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "requestDomains": [
+        "coinhive.com",
+        "coin-hive.com",
+        "authedmine.com",
+        "crypto-loot.com",
+        "cryptoloot.pro",
+        "coinimp.com",
+        "jsecoin.com",
+        "webminepool.com",
+        "minero.cc",
+        "deepminer.net",
+        "ppoi.org",
+        "projectpoi.com",
+        "papoto.com",
+        "2giga.link",
+        "monerominer.rocks",
+        "webminerpool.com",
+        "hostingcloud.racing"
+      ],
+      "resourceTypes": [
+        "script",
+        "xmlhttprequest",
+        "websocket",
+        "sub_frame",
+        "other"
+      ]
+    }
+  },
+  {
+    "id": 20,
+    "priority": 22,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "/gtag/js",
+      "domainType": "thirdParty",
+      "resourceTypes": [
+        "script"
+      ]
+    }
+  },
+  {
+    "id": 21,
+    "priority": 22,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "/fbevents.js",
+      "domainType": "thirdParty",
+      "resourceTypes": [
+        "script"
+      ]
+    }
+  },
+  {
+    "id": 22,
+    "priority": 22,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "/gtm.js",
+      "domainType": "thirdParty",
+      "resourceTypes": [
+        "script"
+      ]
+    }
+  },
+  {
+    "id": 23,
+    "priority": 22,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "/adsbygoogle.js",
+      "resourceTypes": [
+        "script"
+      ]
+    }
+  },
+  {
+    "id": 24,
+    "priority": 20,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "/g/collect?",
+      "resourceTypes": [
+        "ping",
+        "xmlhttprequest",
+        "image",
+        "other"
+      ]
+    }
+  },
+  {
+    "id": 25,
+    "priority": 20,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "/j/collect?",
+      "resourceTypes": [
+        "ping",
+        "xmlhttprequest",
+        "image",
+        "other"
+      ]
+    }
+  },
+  {
+    "id": 26,
+    "priority": 24,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "/popunder",
+      "domainType": "thirdParty",
+      "resourceTypes": [
+        "script",
+        "sub_frame"
+      ]
+    }
+  },
+  {
+    "id": 27,
+    "priority": 24,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "/pop.js",
+      "domainType": "thirdParty",
+      "resourceTypes": [
+        "script"
+      ]
+    }
+  },
+  {
+    "id": 28,
+    "priority": 24,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "/inpage-push",
+      "domainType": "thirdParty",
+      "resourceTypes": [
+        "script",
+        "sub_frame"
+      ]
+    }
+  },
+  {
+    "id": 29,
+    "priority": 24,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "/push-worker.js",
+      "domainType": "thirdParty",
+      "resourceTypes": [
+        "script"
+      ]
+    }
+  },
+  {
+    "id": 30,
+    "priority": 18,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||metrics.",
+      "excludedRequestDomains": [
+        "challenges.cloudflare.com",
+        "turnstile.cloudflare.com",
+        "recaptcha.net",
+        "www.recaptcha.net",
+        "hcaptcha.com",
+        "js.hcaptcha.com",
+        "awswaf.com",
+        "captcha.awswaf.com",
+        "stripe.com",
+        "js.stripe.com",
+        "checkout.stripe.com",
+        "razorpay.com",
+        "checkout.razorpay.com",
+        "cashfree.com",
+        "sdk.cashfree.com",
+        "paypal.com",
+        "payu.in",
+        "paytm.in",
+        "securegw.paytm.in",
+        "billdesk.com",
+        "ccavenue.com",
+        "accounts.google.com",
+        "login.microsoftonline.com",
+        "appleid.apple.com",
+        "auth0.com",
+        "okta.com"
+      ],
+      "resourceTypes": [
+        "script",
+        "xmlhttprequest",
+        "ping",
+        "image",
+        "other"
+      ]
+    }
+  },
+  {
+    "id": 31,
+    "priority": 18,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||smetrics.",
+      "excludedRequestDomains": [
+        "challenges.cloudflare.com",
+        "turnstile.cloudflare.com",
+        "recaptcha.net",
+        "www.recaptcha.net",
+        "hcaptcha.com",
+        "js.hcaptcha.com",
+        "awswaf.com",
+        "captcha.awswaf.com",
+        "stripe.com",
+        "js.stripe.com",
+        "checkout.stripe.com",
+        "razorpay.com",
+        "checkout.razorpay.com",
+        "cashfree.com",
+        "sdk.cashfree.com",
+        "paypal.com",
+        "payu.in",
+        "paytm.in",
+        "securegw.paytm.in",
+        "billdesk.com",
+        "ccavenue.com",
+        "accounts.google.com",
+        "login.microsoftonline.com",
+        "appleid.apple.com",
+        "auth0.com",
+        "okta.com"
+      ],
+      "resourceTypes": [
+        "script",
+        "xmlhttprequest",
+        "ping",
+        "image",
+        "other"
+      ]
+    }
+  },
+  {
+    "id": 32,
+    "priority": 18,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||telemetry.",
+      "excludedRequestDomains": [
+        "challenges.cloudflare.com",
+        "turnstile.cloudflare.com",
+        "recaptcha.net",
+        "www.recaptcha.net",
+        "hcaptcha.com",
+        "js.hcaptcha.com",
+        "awswaf.com",
+        "captcha.awswaf.com",
+        "stripe.com",
+        "js.stripe.com",
+        "checkout.stripe.com",
+        "razorpay.com",
+        "checkout.razorpay.com",
+        "cashfree.com",
+        "sdk.cashfree.com",
+        "paypal.com",
+        "payu.in",
+        "paytm.in",
+        "securegw.paytm.in",
+        "billdesk.com",
+        "ccavenue.com",
+        "accounts.google.com",
+        "login.microsoftonline.com",
+        "appleid.apple.com",
+        "auth0.com",
+        "okta.com"
+      ],
+      "resourceTypes": [
+        "script",
+        "xmlhttprequest",
+        "ping",
+        "image",
+        "other"
+      ]
+    }
+  },
+  {
+    "id": 33,
+    "priority": 18,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||analytics.",
+      "excludedRequestDomains": [
+        "challenges.cloudflare.com",
+        "turnstile.cloudflare.com",
+        "recaptcha.net",
+        "www.recaptcha.net",
+        "hcaptcha.com",
+        "js.hcaptcha.com",
+        "awswaf.com",
+        "captcha.awswaf.com",
+        "stripe.com",
+        "js.stripe.com",
+        "checkout.stripe.com",
+        "razorpay.com",
+        "checkout.razorpay.com",
+        "cashfree.com",
+        "sdk.cashfree.com",
+        "paypal.com",
+        "payu.in",
+        "paytm.in",
+        "securegw.paytm.in",
+        "billdesk.com",
+        "ccavenue.com",
+        "accounts.google.com",
+        "login.microsoftonline.com",
+        "appleid.apple.com",
+        "auth0.com",
+        "okta.com"
+      ],
+      "resourceTypes": [
+        "script",
+        "xmlhttprequest",
+        "ping",
+        "image",
+        "other"
+      ]
+    }
+  },
+  {
+    "id": 34,
+    "priority": 18,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||pixel.",
+      "excludedRequestDomains": [
+        "challenges.cloudflare.com",
+        "turnstile.cloudflare.com",
+        "recaptcha.net",
+        "www.recaptcha.net",
+        "hcaptcha.com",
+        "js.hcaptcha.com",
+        "awswaf.com",
+        "captcha.awswaf.com",
+        "stripe.com",
+        "js.stripe.com",
+        "checkout.stripe.com",
+        "razorpay.com",
+        "checkout.razorpay.com",
+        "cashfree.com",
+        "sdk.cashfree.com",
+        "paypal.com",
+        "payu.in",
+        "paytm.in",
+        "securegw.paytm.in",
+        "billdesk.com",
+        "ccavenue.com",
+        "accounts.google.com",
+        "login.microsoftonline.com",
+        "appleid.apple.com",
+        "auth0.com",
+        "okta.com"
+      ],
+      "resourceTypes": [
+        "script",
+        "xmlhttprequest",
+        "ping",
+        "image",
+        "other"
+      ]
+    }
+  },
+  {
+    "id": 35,
+    "priority": 18,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "urlFilter": "||beacon.",
+      "excludedRequestDomains": [
+        "challenges.cloudflare.com",
+        "turnstile.cloudflare.com",
+        "recaptcha.net",
+        "www.recaptcha.net",
+        "hcaptcha.com",
+        "js.hcaptcha.com",
+        "awswaf.com",
+        "captcha.awswaf.com",
+        "stripe.com",
+        "js.stripe.com",
+        "checkout.stripe.com",
+        "razorpay.com",
+        "checkout.razorpay.com",
+        "cashfree.com",
+        "sdk.cashfree.com",
+        "paypal.com",
+        "payu.in",
+        "paytm.in",
+        "securegw.paytm.in",
+        "billdesk.com",
+        "ccavenue.com",
+        "accounts.google.com",
+        "login.microsoftonline.com",
+        "appleid.apple.com",
+        "auth0.com",
+        "okta.com"
+      ],
+      "resourceTypes": [
+        "script",
+        "xmlhttprequest",
+        "ping",
+        "image",
+        "other"
+      ]
+    }
+  },
+  {
+    "id": 40,
+    "priority": 26,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "regexFilter": "^https?://[^/]+/(?:popunder|pop-under|pu_redirect|clickunder|directlink|inpage-push)[/?._-]",
+      "domainType": "thirdParty",
+      "excludedRequestDomains": [
+        "challenges.cloudflare.com",
+        "turnstile.cloudflare.com",
+        "recaptcha.net",
+        "www.recaptcha.net",
+        "hcaptcha.com",
+        "js.hcaptcha.com",
+        "awswaf.com",
+        "captcha.awswaf.com",
+        "stripe.com",
+        "js.stripe.com",
+        "checkout.stripe.com",
+        "razorpay.com",
+        "checkout.razorpay.com",
+        "cashfree.com",
+        "sdk.cashfree.com",
+        "paypal.com",
+        "payu.in",
+        "paytm.in",
+        "securegw.paytm.in",
+        "billdesk.com",
+        "ccavenue.com",
+        "accounts.google.com",
+        "login.microsoftonline.com",
+        "appleid.apple.com",
+        "auth0.com",
+        "okta.com"
+      ],
+      "resourceTypes": [
+        "main_frame",
+        "sub_frame",
+        "script",
+        "xmlhttprequest"
+      ]
+    }
+  },
+  {
+    "id": 41,
+    "priority": 26,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "regexFilter": "^https?://([^/]+\\.)?(onclick|popunder|pushads|adclick|trkclick)[a-z0-9-]*\\.[a-z]+/",
+      "domainType": "thirdParty",
+      "excludedRequestDomains": [
+        "challenges.cloudflare.com",
+        "turnstile.cloudflare.com",
+        "recaptcha.net",
+        "www.recaptcha.net",
+        "hcaptcha.com",
+        "js.hcaptcha.com",
+        "awswaf.com",
+        "captcha.awswaf.com",
+        "stripe.com",
+        "js.stripe.com",
+        "checkout.stripe.com",
+        "razorpay.com",
+        "checkout.razorpay.com",
+        "cashfree.com",
+        "sdk.cashfree.com",
+        "paypal.com",
+        "payu.in",
+        "paytm.in",
+        "securegw.paytm.in",
+        "billdesk.com",
+        "ccavenue.com",
+        "accounts.google.com",
+        "login.microsoftonline.com",
+        "appleid.apple.com",
+        "auth0.com",
+        "okta.com"
+      ],
+      "resourceTypes": [
+        "main_frame",
+        "sub_frame",
+        "script",
+        "xmlhttprequest",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 42,
+    "priority": 25,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "regexFilter": "^https?://[^/]+/(?:sw|push|notif)[-_]?(?:worker|ad|pop)\\.js(?:\\?|$)",
+      "domainType": "thirdParty",
+      "excludedRequestDomains": [
+        "challenges.cloudflare.com",
+        "turnstile.cloudflare.com",
+        "recaptcha.net",
+        "www.recaptcha.net",
+        "hcaptcha.com",
+        "js.hcaptcha.com",
+        "awswaf.com",
+        "captcha.awswaf.com",
+        "stripe.com",
+        "js.stripe.com",
+        "checkout.stripe.com",
+        "razorpay.com",
+        "checkout.razorpay.com",
+        "cashfree.com",
+        "sdk.cashfree.com",
+        "paypal.com",
+        "payu.in",
+        "paytm.in",
+        "securegw.paytm.in",
+        "billdesk.com",
+        "ccavenue.com",
+        "accounts.google.com",
+        "login.microsoftonline.com",
+        "appleid.apple.com",
+        "auth0.com",
+        "okta.com"
+      ],
+      "resourceTypes": [
+        "script"
+      ]
+    }
+  },
+  {
+    "id": 43,
+    "priority": 25,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "regexFilter": "^https?://[^/]+/(?:adserv|adserver|adsystem|adtrack|adclick|adbanner)[a-z0-9_-]*/",
+      "domainType": "thirdParty",
+      "excludedRequestDomains": [
+        "challenges.cloudflare.com",
+        "turnstile.cloudflare.com",
+        "recaptcha.net",
+        "www.recaptcha.net",
+        "hcaptcha.com",
+        "js.hcaptcha.com",
+        "awswaf.com",
+        "captcha.awswaf.com",
+        "stripe.com",
+        "js.stripe.com",
+        "checkout.stripe.com",
+        "razorpay.com",
+        "checkout.razorpay.com",
+        "cashfree.com",
+        "sdk.cashfree.com",
+        "paypal.com",
+        "payu.in",
+        "paytm.in",
+        "securegw.paytm.in",
+        "billdesk.com",
+        "ccavenue.com",
+        "accounts.google.com",
+        "login.microsoftonline.com",
+        "appleid.apple.com",
+        "auth0.com",
+        "okta.com"
+      ],
+      "resourceTypes": [
+        "script",
+        "sub_frame",
+        "image",
+        "xmlhttprequest",
+        "ping"
+      ]
+    }
+  },
+  {
+    "id": 44,
+    "priority": 24,
+    "action": {
+      "type": "block"
+    },
+    "condition": {
+      "regexFilter": "^https?://[^/]+/(?:telemetry|rum|beacon|analytics)[-_]?(?:v[0-9]+)?\\.(?:min\\.)?js(?:\\?|$)",
+      "domainType": "thirdParty",
+      "excludedRequestDomains": [
+        "challenges.cloudflare.com",
+        "turnstile.cloudflare.com",
+        "recaptcha.net",
+        "www.recaptcha.net",
+        "hcaptcha.com",
+        "js.hcaptcha.com",
+        "awswaf.com",
+        "captcha.awswaf.com",
+        "stripe.com",
+        "js.stripe.com",
+        "checkout.stripe.com",
+        "razorpay.com",
+        "checkout.razorpay.com",
+        "cashfree.com",
+        "sdk.cashfree.com",
+        "paypal.com",
+        "payu.in",
+        "paytm.in",
+        "securegw.paytm.in",
+        "billdesk.com",
+        "ccavenue.com",
+        "accounts.google.com",
+        "login.microsoftonline.com",
+        "appleid.apple.com",
+        "auth0.com",
+        "okta.com"
+      ],
+      "resourceTypes": [
+        "script"
+      ]
+    }
+  }
+]

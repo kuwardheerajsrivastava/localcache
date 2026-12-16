@@ -1,0 +1,12 @@
+/* Hide only recognizable ad containers; do not hide anti-adblock dialogs or overlays. */
+ins.adsbygoogle,
+iframe[id^="google_ads_iframe"],
+div[id^="google_ads_iframe"],
+div[id^="div-gpt-ad-"],
+[data-ad-slot]:empty {
+  display: none !important;
+  height: 0 !important;
+  min-height: 0 !important;
+  overflow: hidden !important;
+  pointer-events: none !important;
+}

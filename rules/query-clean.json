@@ -1,0 +1,67 @@
+[
+  {
+    "id": 100,
+    "priority": 15,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "transform": {
+          "queryTransform": {
+            "removeParams": [
+              "utm_source",
+              "utm_medium",
+              "utm_campaign",
+              "utm_term",
+              "utm_content",
+              "utm_id",
+              "fbclid",
+              "gclid",
+              "dclid",
+              "msclkid",
+              "mc_cid",
+              "mc_eid",
+              "yclid",
+              "igshid",
+              "_hsenc",
+              "_hsmi"
+            ]
+          }
+        }
+      }
+    },
+    "condition": {
+      "excludedRequestDomains": [
+        "challenges.cloudflare.com",
+        "turnstile.cloudflare.com",
+        "recaptcha.net",
+        "www.recaptcha.net",
+        "hcaptcha.com",
+        "js.hcaptcha.com",
+        "awswaf.com",
+        "captcha.awswaf.com",
+        "stripe.com",
+        "js.stripe.com",
+        "checkout.stripe.com",
+        "razorpay.com",
+        "checkout.razorpay.com",
+        "cashfree.com",
+        "sdk.cashfree.com",
+        "paypal.com",
+        "payu.in",
+        "paytm.in",
+        "securegw.paytm.in",
+        "billdesk.com",
+        "ccavenue.com",
+        "accounts.google.com",
+        "login.microsoftonline.com",
+        "appleid.apple.com",
+        "auth0.com",
+        "okta.com"
+      ],
+      "resourceTypes": [
+        "main_frame",
+        "sub_frame"
+      ]
+    }
+  }
+]

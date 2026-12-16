@@ -1,0 +1,63 @@
+{
+  "manifest_version": 3,
+  "name": "LocalCache — Autonomous Speed & Ad Shield",
+  "short_name": "LocalCache",
+  "version": "7.0.2",
+  "description": "Free local-first Chromium extension with conservative same-origin caching, ad/tracker blocking, site bypass controls, and recovery helpers.",
+  "minimum_chrome_version": "116",
+  "message_serialization": "structured_clone",
+  "permissions": [
+    "storage",
+    "unlimitedStorage",
+    "scripting",
+    "alarms",
+    "webNavigation",
+    "webRequest",
+    "declarativeNetRequest",
+    "declarativeNetRequestWithHostAccess",
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "src/service-worker.js",
+    "type": "module"
+  },
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "ruleset_ads_trackers",
+        "enabled": true,
+        "path": "rules/ads-and-trackers.json"
+      },
+      {
+        "id": "ruleset_query_clean",
+        "enabled": true,
+        "path": "rules/query-clean.json"
+      }
+    ]
+  },
+  "action": {
+    "default_title": "LocalCache v7.0.2",
+    "default_popup": "src/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "commands": {
+    "toggle-bypass": {
+      "suggested_key": {
+        "default": "Alt+Shift+B"
+      },
+      "description": "Toggle Bypass Site on the active tab"
+    }
+  }
+}

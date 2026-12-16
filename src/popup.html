@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>LocalCache Autonomous</title>
+  <link rel="stylesheet" href="ui.css" />
+</head>
+<body>
+  <header>
+    <div class="title">LocalCache <span class="pill ok">FREE · v7.0.2</span></div>
+    <span class="pill ok" id="masterBadge">RUNNING</span>
+  </header>
+
+  <div class="card">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+      <strong id="hostName" style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">—</strong>
+      <span class="pill ok" id="tierBadge">NATIVE</span>
+    </div>
+    <div class="muted" id="hostDetail" style="margin-top:4px;">Zero-UI background monitor active.</div>
+  </div>
+
+  <div class="grid">
+    <div class="stat"><div class="stat-v" id="sHits">0</div><div class="stat-k">Cache Hits</div></div>
+    <div class="stat"><div class="stat-v" id="sRescued">0</div><div class="stat-k">Auto-Rescued</div></div>
+    <div class="stat"><div class="stat-v" id="sHeals">0</div><div class="stat-k">Self-Heals</div></div>
+  </div>
+
+  <div class="card">
+    <div class="muted" style="margin-bottom:6px;">Silent Auto-Debug Log</div>
+    <div id="debugList" class="muted">No interventions needed yet.</div>
+  </div>
+
+  <div class="actions">
+    <button id="toggleBtn">Pause</button>
+    <button id="bypassBtn">Bypass Site</button>
+    <button id="resetBtn">Reset</button>
+  </div>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
