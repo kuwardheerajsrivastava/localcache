@@ -50,3 +50,7 @@ The tests validate shared cache-policy helpers, manifest/ruleset structure, mess
 - The static ad/tracker list and limited site-specific hanging-asset rules can affect some sites. Use **Bypass Site** on a site that misbehaves.
 - No extension can guarantee reduced data use or faster loads for every website.
 - This project does not upload browsing data to a developer-operated server and has no account or subscription service.
+
+## Support 
+- https://buymeacoffee.com/kuwardheerajsrivastava
+- https://aaspaas.website
